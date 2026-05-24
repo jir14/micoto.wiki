@@ -1,12 +1,14 @@
 # Table of contents
-* [Home][home]
-* [Installation][installation]
-* * [Requirements][https://github.com/jir14/micoto/wiki/Installation#requirements]
-* [Initialization][initialization]
-* [Administration][administration]
-
-[home]: https://github.com/jir14/micoto/wiki
-[installation]: https://github.com/jir14/micoto/wiki/Installation
-[initialization]: https://github.com/jir14/micoto/wiki/Initialization
-[configuration_window]: https://github.com/jir14/micoto/wiki/Configuration-window
-[administration]: https://github.com/jir14/micoto/wiki/Administration
+* [Home](https://github.com/jir14/micoto/wiki)
+* [Installation](https://github.com/jir14/micoto/wiki/Installation)
+  * [Requirements](https://github.com/jir14/micoto/wiki/Installation#requirements)
+  * [Installation](https://github.com/jir14/micoto/wiki/Installation#installation)
+  * [Run the app](https://github.com/jir14/micoto/wiki/Installation#run-the-app)
+* [Initialization](https://github.com/jir14/micoto/wiki/Initialization)
+  * [First steps](https://github.com/jir14/micoto/wiki/Initialization#first-steps)
+  * [Connecting to devices](https://github.com/jir14/micoto/wiki/Initialization#connecting-to-devices)
+* [Administration](https://github.com/jir14/micoto/wiki/Administration)
+  * [Admin app](https://github.com/jir14/micoto/wiki/Administration#admin-app)
+    * [Create new device db](https://github.com/jir14/micoto/wiki/Administration#create-new-device-db)
+    * [Command map](https://github.com/jir14/micoto/wiki/Administration#command-map)
+    * [Command scan](https://github.com/jir14/micoto/wiki/Administration#command-scan)
