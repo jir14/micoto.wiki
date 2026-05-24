@@ -11,3 +11,6 @@ For requirements installation, run `pip install dearpygui cryptography`.
 
 # Installation
 Optain copy from [github.com](github.com/jir14/micoto) or run `git clone https://github.com/jir14/micoto.git`.
+
+# Run the app
+To run the micoto app, run `py micoto.pyw` in terminal or double click on the file.
