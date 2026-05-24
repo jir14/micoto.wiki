@@ -1,0 +1,1 @@
+This project is part of bachelor's thesis. There is absolutely no warranty.
