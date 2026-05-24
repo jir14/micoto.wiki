@@ -1,0 +1,28 @@
+# First steps
+First steps should lead to the upper left corner of the app. There is *DB files* menu which opens after click.\
+
+![Image showing open DB files menu](https://github.com/jir14/micoto/blob/dev/docs/wiki/user_app_show_menu.png)
+
+You should go through each menu item by clicking on it and choosing the right file or filling password.
+
+> [!NOTE]
+> Database files and password should be provided to you by your administrator. If so, you should use only those and never share them with anyone.
+
+> [!TIP]
+> It is recommended to follow the menu items step by step.
+
+> [!WARNING]
+> Do not click on *decrypt* button until you are sure that you are chosen the right files. It can cause confusion with ability to listed devices available for connection or configuration options later.
+
+> [!CAUTION]
+> The entered password is not checked. Be careful when entering it.
+
+# Connecting to devices
+After decrypting the device database, you should see all available devices. To open the configuration interface, select the intended devices by highlighting them by mouse click and clicking on *Connect* button.
+
+![Image showing decrypted device file](https://github.com/jir14/micoto/blob/dev/docs/wiki/db_decrypt.png)
+
+> [!TIP]
+> If nothing happens for few seconds, you probably entered the password wrong and the app can not open valid connection. It is recommended to close the app entirely and open new instance. By following this tip, you can avoid some errors or undesired behavior.
+
+If everything done properly, configuration window should open immediately. App initialization is done.
