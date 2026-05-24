@@ -26,6 +26,6 @@ After decrypting the device database, you should see all available devices. To o
 > If nothing happens for few seconds, you probably entered the password wrong and the app can not open valid connection. It is recommended to close the app entirely and open new instance. By following this tip, you can avoid some errors or undesired behavior.
 
 > [!NOTE]
-> Note that displayed devices are illustrative. You probably will never see them.
+> Note that show devices are illustrative. You probably will never see them.
 
 If everything done properly, configuration window should open immediately. App initialization is done.
