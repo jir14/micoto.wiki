@@ -1,5 +1,5 @@
 # First steps
-First steps should lead to the upper left corner of the app. There is *DB files* menu which opens after click.\
+First steps should lead to the upper left corner of the app. There is *DB files* menu which opens after click.
 
 <img width="252" alt="Image showing open DB files menu" src="https://github.com/user-attachments/assets/c39dd81d-2719-4d06-93af-f7edcae8c47c" />
 
