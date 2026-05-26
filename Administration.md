@@ -1,5 +1,5 @@
 # Admin app
-For administrative purposes, there is separate app called *admin.pyw*. This app allows administrators to scan available commands, create and edit device database and create custom command database. To run the administrative micoto app, run `py admin.pyw` in terminal or double click on the file.
+For administrative purposes, there is separate app called *admin.py*. This app allows administrators to scan available commands, create and edit device database and create custom command database. To run the administrative micoto app, run `py admin.py` in terminal or double click on the file.
 
 Window simular to user app should open. There will be more options on the top.\
 <img width="339" alt="Opened admin app" src="https://github.com/user-attachments/assets/a515c419-b12f-4b96-9936-ec82c008929a" />\
